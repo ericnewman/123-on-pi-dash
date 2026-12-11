@@ -1,0 +1,27 @@
+# 123 On Pi dashboard — starts at boot straight onto the display (no desktop).
+# Installed by deploy/install.sh, which fills in @USER@ and @REPO@.
+[Unit]
+Description=123 On Pi dashboard
+After=bluetooth.target
+Wants=bluetooth.target
+
+[Service]
+User=@USER@
+WorkingDirectory=@REPO@
+Environment=QT_QPA_PLATFORM=eglfs
+Environment=QT_QPA_EGLFS_HIDECURSOR=1
+Environment=QT_QPA_EGLFS_ALWAYS_SET_MODE=1
+Environment=PYTHONUNBUFFERED=1
+# --night-pin 17: panel lights (GPIO17, header pin 11)
+# --ignition-pin 27: ignition-switched feed (GPIO27, header pin 13) → clean shutdown at key-off
+# Touch Display 2: the Goodix touch driver can probe before the panel has powered the
+# controller ("I2C communication failure: -5") and then gives up. Retry it for up to 20 s.
+# Skipped when there is no Goodix device. "+" runs it as root, "-" keeps a failure from stopping
+# the dash, and "$$" is how systemd spells a shell "$".
+ExecStartPre=-+/bin/sh -c 'c=/sys/bus/i2c/devices/10-005d; [ -e $$c ] || exit 0; for i in 1 2 3 4 5 6 7 8 9 10; do [ -e $$c/driver ] && exit 0; echo 10-005d > /sys/bus/i2c/drivers/Goodix-TS/bind 2>/dev/null; sleep 2; done'
+ExecStart=@REPO@/.venv/bin/python -m dash.app --source ble --fullscreen --night-pin 17 --ignition-pin 27
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

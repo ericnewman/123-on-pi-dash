@@ -1,0 +1,62 @@
+{
+ "_doc": "The CHECK lamp's screen: a short title and a remedy for each live check, in the order problems are listed. Read by tune123/timing.py and CheckLamp.swift; the check's message is the diagnosis.",
+ "order": [
+  "unitHot",
+  "supplyHigh",
+  "chargingLow",
+  "tuningMode",
+  "curveOutsideRange",
+  "offCurve",
+  "advanceOutsideRange",
+  "idleVacuumLow",
+  "idleSlow",
+  "idleUnsteady",
+  "hesitation"
+ ],
+ "kinds": {
+  "unitHot": {
+   "title": "Unit hot",
+   "remedy": "Let it cool before a long drive. Check that the engine isn't overheating and that the 123\\TUNE+ isn't shielded from the airflow or sitting close to the exhaust manifold."
+  },
+  "supplyHigh": {
+   "title": "Voltage high",
+   "remedy": "Have the voltage regulator checked soon. Over 15 V can damage the 123\\TUNE+, the bulbs and the battery."
+  },
+  "chargingLow": {
+   "title": "Charging low",
+   "remedy": "Check the fan belt tension, then the dynamo or alternator wiring and the regulator. A battery that isn't charging runs the car down."
+  },
+  "tuningMode": {
+   "title": "Tuning mode on",
+   "remedy": "Turn tuning mode off in the 123\\TUNE+ app, then check the timing again."
+  },
+  "curveOutsideRange": {
+   "title": "Curve outside the range",
+   "remedy": "Check the engine you compare with and the curve that's loaded. If the unit holds this curve, compare it with the curve guide before changing it in the 123\\TUNE+ app."
+  },
+  "offCurve": {
+   "title": "Advance off the curve",
+   "remedy": "Load the curve the unit holds, and check that tuning mode is off."
+  },
+  "advanceOutsideRange": {
+   "title": "Advance outside the range",
+   "remedy": "Check the static timing with a timing light, then enter what it reads under Calibrate."
+  },
+  "idleVacuumLow": {
+   "title": "Low idle vacuum",
+   "remedy": "Look and listen for a vacuum leak: hoses, the carburetor and manifold gaskets, the brake servo. Late static timing also lowers idle vacuum. If the unit's hose is on a carburetor take-off, turn on Ported vacuum under Calibrate."
+  },
+  "idleSlow": {
+   "title": "Idle slow",
+   "remedy": "Set the idle speed with the throttle stop screws, with the engine warm."
+  },
+  "idleUnsteady": {
+   "title": "Idle unsteady",
+   "remedy": "Set the mixture and balance the carburetors, with the engine warm, and check for an air leak."
+  },
+  "hesitation": {
+   "title": "Hesitation",
+   "remedy": "Top up the SU damper oil. If it persists, check the mixture, then try less advance at that speed and load."
+  }
+ }
+}

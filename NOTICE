@@ -1,0 +1,30 @@
+123 On Pi
+Copyright 2026 Endogen LLC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+The license covers the source code, the gauge renderer and the gauge artwork it
+produces (assets/gauges/), the 3D-printable parts in hardware/, the test
+data and the documentation.
+
+Not covered by the license:
+
+- The Endogen name and logo, and the images in assets/brand/ (the Endogen
+  logo, the app icon and the boot splash). Endogen LLC reserves all rights to
+  them. A fork must replace them with its own and must not present itself as
+  an Endogen product. Section 6 of the license already withholds trademark
+  rights; this states which marks are meant.
+- The apple/ folder, where present. It holds the sources of separate,
+  proprietary Endogen apps and is not part of 123 On Pi.
+
+Fonts in assets/fonts/ are third-party works under the SIL Open Font License
+1.1, with their license texts alongside them: Barlow Semi Condensed, DSEG7
+Classic and Space Grotesk.
+
+123\TUNE+, 123\SWITCH and 123ignition are trademarks of Albertronic B.V.
+123 On Pi is an independent project, not an official product of Albertronic
+B.V., and isn't made, endorsed or supported by them.
+
+Protocol facts come from public reverse-engineering work that has no license:
+iafilius/123Tune-plus-Simulator, niedi74/waveshare-vdo-clock and
+niedi74/spartan3v2-can-adapter. This project reuses facts from that work, not
+its code.

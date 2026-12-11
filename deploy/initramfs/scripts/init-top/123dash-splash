@@ -1,0 +1,17 @@
+#!/bin/sh
+# Draws the Endogen logo as soon as the panel's framebuffer is up, without holding up the boot.
+PREREQ="udev"
+prereqs() { echo "$PREREQ"; }
+case "$1" in prereqs) prereqs; exit 0 ;; esac
+
+for m in i2c_bcm2835 i2c_mux_pinctrl rpi_panel_v2_regulator pwm_bl panel_ilitek_ili9881c vc4; do
+    modprobe -q "$m"
+done
+(
+    i=0
+    while [ "$(cat /sys/class/graphics/fb0/virtual_size 2>/dev/null)" != "720,1280" ] && [ $i -lt 50 ]; do
+        sleep 0.1; i=$((i + 1))
+    done
+    zcat /splash/endogen.rgb565.gz > /dev/fb0 2>/dev/null && : > /run/123dash-logo-shown   # /run carries into the system
+) &
+exit 0

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Test fixture in 123\TUNE .123 format. Values are invented for tests. -->
+<Tune>
+  <IgnitionCurves>
+    <AdvanceCurve>
+      <MaxRPM>6000</MaxRPM>
+      <AdvancePoint><RPM>500</RPM><AdvanceDegrees>3</AdvanceDegrees></AdvancePoint>
+      <AdvancePoint><RPM>1500</RPM><AdvanceDegrees>9</AdvanceDegrees></AdvancePoint>
+      <AdvancePoint><RPM>1900</RPM><AdvanceDegrees>15</AdvanceDegrees></AdvancePoint>
+      <AdvancePoint><RPM>2900</RPM><AdvanceDegrees>24</AdvanceDegrees></AdvancePoint>
+      <AdvancePoint><RPM>4200</RPM><AdvanceDegrees>36</AdvanceDegrees></AdvancePoint>
+      <AdvancePoint><RPM>8000</RPM><AdvanceDegrees>36</AdvanceDegrees></AdvancePoint>
+    </AdvanceCurve>
+    <VacuumCurve>
+      <StartMAP>1500</StartMAP>
+      <VacuumPoint><kP>0</kP><VacuumDegrees>10</VacuumDegrees></VacuumPoint>
+      <VacuumPoint><kP>50</kP><VacuumDegrees>10</VacuumDegrees></VacuumPoint>
+      <VacuumPoint><kP>66</kP><VacuumDegrees>0</VacuumDegrees></VacuumPoint>
+      <VacuumPoint><kP>100</kP><VacuumDegrees>0</VacuumDegrees></VacuumPoint>
+    </VacuumCurve>
+  </IgnitionCurves>
+</Tune>

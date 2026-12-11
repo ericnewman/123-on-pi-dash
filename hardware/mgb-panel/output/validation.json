@@ -1,0 +1,58 @@
+{
+  "units": "mm",
+  "status": "FIT PROTOTYPE - rear hardware clearance unverified",
+  "holes_xy_front_view_y_up": [
+    [
+      -51.915000000000006,
+      24.65
+    ],
+    [
+      -51.915000000000006,
+      -26.85
+    ],
+    [
+      52.455,
+      24.65
+    ],
+    [
+      52.455,
+      -26.85
+    ]
+  ],
+  "mount_z": 10.88,
+  "sleeve_depth_from_dash_mm": 16.0,
+  "rear_z": 21.5,
+  "assumed_glass_rear_relief": 3.5,
+  "parts": {
+    "bezel_PROTOTYPE": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 56998.419100247,
+      "bounding_box_mm": [
+        151.20409591571556,
+        111.60409591571555,
+        21.502951601769176
+      ]
+    },
+    "face_fit_gauge": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7139.800671058459,
+      "bounding_box_mm": [
+        151.20361437564557,
+        111.60361437564556,
+        2.0036143756455704
+      ]
+    },
+    "dash_fit_gauge": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3971.7982236861535,
+      "bounding_box_mm": [
+        135.4018072878228,
+        92.4018072878228,
+        3.001807287822797
+      ]
+    }
+  }
+}

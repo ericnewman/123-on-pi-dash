@@ -1,0 +1,763 @@
+{
+  "about": "Published distributor advance for classic British engines, crank degrees at crank rpm, vacuum disconnected. A starting point for checks, not a spec for any one car: figures assume a new engine on period fuel. Each entry names its source, a confidence (verified, likely or unverified) and notes. Mechanical advance from the Lucas data sheet is in distributor degrees, doubled here to crank degrees; static timing is mostly from Moss Motors car specifications.",
+  "engines": [
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 779/780",
+      "market": "Non-North America",
+      "years": "1973–74",
+      "distributor": "Lucas 25D4 41234/41391",
+      "static_deg": 6,
+      "centrifugal": [
+        [2200, 12],
+        [3600, 22],
+        [4500, 28]
+      ],
+      "includes_static": "unclear",
+      "source": "https://www.mgb-stuff.org.uk/curvestext.htm",
+      "confidence": "likely",
+      "notes": "The table's author warns some figures appear to include static and others don't."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 846/847",
+      "market": "Non-North America",
+      "years": "1974–75",
+      "distributor": "Lucas 45D4 41610",
+      "static_deg": 7,
+      "centrifugal": [
+        [2600, 8],
+        [3400, 12],
+        [5400, 22]
+      ],
+      "includes_static": "unclear",
+      "source": "https://www.mgb-stuff.org.uk/curvestext.htm",
+      "confidence": "likely",
+      "notes": "The table's author warns some figures appear to include static and others don't."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 672/673",
+      "market": "USA and Canada",
+      "years": "1972–74",
+      "distributor": "Lucas 25D4 41491",
+      "static_deg": 6,
+      "centrifugal": [
+        [2025, 16],
+        [3825, 32],
+        [4800, 39]
+      ],
+      "includes_static": "unclear",
+      "source": "https://www.mgb-stuff.org.uk/curvestext.htm",
+      "confidence": "likely",
+      "notes": "The table's author warns some figures appear to include static and others don't."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 883/884",
+      "market": "USA",
+      "years": "1976–80",
+      "distributor": "Lucas 45DE4 41693",
+      "static_deg": 7,
+      "centrifugal": [
+        [2000, 15],
+        [3500, 30],
+        [4500, 35]
+      ],
+      "includes_static": "unclear",
+      "source": "https://www.mgb-stuff.org.uk/curvestext.htm",
+      "confidence": "likely",
+      "notes": "The table's author warns some figures appear to include static and others don't."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18G/18GA/18GB/18GD/18GG (high compression)",
+      "market": "UK/All",
+      "years": "1962–67",
+      "distributor": "Lucas 25D4 40897A",
+      "static_deg": 10,
+      "centrifugal": [
+        [400, 0],
+        [600, 3],
+        [900, 9],
+        [3000, 20]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Static 10 HC / 8 LC from Moss mossmotors.com/mgb-roadster-62-70 and mgb-stuff. mgb-stuff's 40897/40916 row lists crank points that match the 40916 (LC) curve, not 40897A's 20 deg at 3000 rpm, so the 40897A curve is only from the Lucas sheet. Static: https://www.mgb-stuff.org.uk/curvestext.htm and https://mossmotors.com/mgb-roadster-62-70 give 10 deg BTDC (HC). Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18G/18GA/18GB/18GD/18GG (low compression)",
+      "market": "UK/All",
+      "years": "1962–67",
+      "distributor": "Lucas 25D4 40916",
+      "static_deg": 8,
+      "centrifugal": [
+        [600, 0],
+        [800, 8],
+        [1000, 9],
+        [3000, 18],
+        [4400, 24]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "likely",
+      "notes": "Crank points 24@4400, 18@3000, 9@1000, 8@800 match the mgb-stuff 40897/40916 list. Vacuum code 4/10/12. Static: https://www.mgb-stuff.org.uk/curvestext.htm and https://mossmotors.com/mgb-roadster-62-70 give 8 deg BTDC (LC). Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18GF/18GH/18GJ (high compression)",
+      "market": "All (USA & Canada 1967–70 per mgb-stuff)",
+      "years": "1967–71",
+      "distributor": "Lucas 25D4 41155A (also 40897)",
+      "static_deg": 10,
+      "centrifugal": [
+        [400, 0],
+        [600, 3],
+        [900, 9],
+        [3000, 20]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "likely",
+      "notes": "CONTRADICTION: mgb-stuff.org.uk lists 10@500, 24@1625, 30@3000 for this engine; those equal the Lucas curve plus the 10 deg static (e.g. 3000 rpm: 20+10 = 30), so mgb-stuff's figures appear to include static. Static: https://www.mgb-stuff.org.uk/curvestext.htm gives static 10. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18GK",
+      "market": "USA & Canada",
+      "years": "1971",
+      "distributor": "Lucas 25D4 41339",
+      "static_deg": 10,
+      "centrifugal": [
+        [1000, 10],
+        [2800, 24],
+        [4600, 30]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "likely",
+      "notes": "Crank points 10@1000, 24@2800, 30@4600 match mgb-stuff's 41339 row. Lucas sheet marks it LC, mgb-stuff marks it HC. Manifold vacuum 7/13/5. Static: https://www.mgb-stuff.org.uk/curvestext.htm gives static 10. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 581/582/583",
+      "market": "UK/Home market",
+      "years": "1971–73",
+      "distributor": "Lucas 25D4 41288A (HC)",
+      "static_deg": 10,
+      "centrifugal": [
+        [400, 0],
+        [600, 6],
+        [1600, 18],
+        [3000, 20]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "CONTRADICTION: mgb-stuff's 41288 row is garbled but lists 15@1600 and 3@600 where the Lucas sheet gives 18@1600 and 6@600. Lucas sheet years read 1966-70; mgb-stuff reads Aug 1971-Nov 1973. Static: https://www.mgb-stuff.org.uk/curvestext.htm gives static 10. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 584/585",
+      "market": "USA & Canada",
+      "years": "1971–72",
+      "distributor": "Lucas 25D4 41370 (LC)",
+      "static_deg": 10,
+      "centrifugal": [
+        [1850, 20],
+        [3600, 35],
+        [4800, 41]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "likely",
+      "notes": "Crank points 20@1850, 35@3600, 41@4800 match mgb-stuff. Manifold vacuum 7/13/6. Static: https://www.mgb-stuff.org.uk/curvestext.htm gives static 10. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 797/798 (also 836/837)",
+      "market": "USA & Canada",
+      "years": "1974–76",
+      "distributor": "Lucas 45D4 41599 (LC)",
+      "static_deg": 7,
+      "centrifugal": [
+        [2000, 18],
+        [4000, 32],
+        [5000, 36]
+      ],
+      "includes_static": "unclear",
+      "source": "https://www.mgb-stuff.org.uk/curvestext.htm",
+      "confidence": "unverified",
+      "notes": "Crank degrees at crank rpm as printed on mgb-stuff.org.uk; that page says the 41693 curve may include static, and does not say for this one. Lucas sheet has only a fragment for 41599E."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 801/802",
+      "market": "USA",
+      "years": "1975–76",
+      "distributor": "Lucas 45DE4 41600 (LC)",
+      "static_deg": 7,
+      "centrifugal": [
+        [2000, 15],
+        [3500, 30],
+        [4500, 35]
+      ],
+      "includes_static": "unclear",
+      "source": "https://www.mgb-stuff.org.uk/curvestext.htm",
+      "confidence": "unverified",
+      "notes": "Crank degrees at crank rpm as printed on mgb-stuff.org.uk. Same figures as 41693 (883/884), which that page says may include the static figure."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 892/893",
+      "market": "Canada",
+      "years": "1976–80",
+      "distributor": "Lucas 45D4 41692 (LC)",
+      "static_deg": 7,
+      "centrifugal": [
+        [2000, 18],
+        [4000, 32],
+        [5000, 36]
+      ],
+      "includes_static": "unclear",
+      "source": "https://www.mgb-stuff.org.uk/curvestext.htm",
+      "confidence": "unverified",
+      "notes": "Crank degrees at crank rpm from mgb-stuff.org.uk; static 7 attributed there to Haynes."
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "engine": "18V 890/891",
+      "market": "California 1976–79; Japan 1980",
+      "years": "1976–80",
+      "distributor": "Lucas 45DE4 41695 (LC)",
+      "static_deg": 7,
+      "centrifugal": [
+        [2000, 15],
+        [3500, 30],
+        [4500, 35]
+      ],
+      "includes_static": "unclear",
+      "source": "https://www.mgb-stuff.org.uk/curvestext.htm",
+      "confidence": "unverified",
+      "notes": "Crank degrees at crank rpm from mgb-stuff.org.uk."
+    },
+    {
+      "make": "MG",
+      "model": "MGA 1500",
+      "engine": "15GB/15GD",
+      "market": "All",
+      "years": "1955–59",
+      "distributor": "Lucas DM2P4 40510 (E/H curve 546)",
+      "static_deg": 7,
+      "centrifugal": [
+        [300, 0],
+        [600, 3],
+        [1300, 14],
+        [3000, 24.5]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "likely",
+      "notes": "Max 12.25 distributor degrees agrees with mgaguru.com/mgtech/ignition/ig116a.htm. Lucas sheet lists 40510B/D/F for MGA 1500 and 1600 and Magnette ZA; only the E/H variant has the full curve. Static: https://mossmotors.com/mga-1500 lists 7 deg BTDC (the page also cites 7 deg as the shop manual figure on mgaguru ig116a). Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "MGA 1600",
+      "engine": "16GA",
+      "market": "All",
+      "years": "1959–61",
+      "distributor": "Lucas DM2P4 40510 (E/H curve 546)",
+      "static_deg": 7,
+      "centrifugal": [
+        [300, 0],
+        [600, 3],
+        [1300, 14],
+        [3000, 24.5]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "likely",
+      "notes": "Same 40510 curve as MGA 1500. Static: https://mossmotors.com/mga-1600 lists 7 deg BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "Sprite",
+      "engine": "Mk I · 948",
+      "market": "UK/All",
+      "years": "1958–61",
+      "distributor": "Lucas DM2P4 40561",
+      "static_deg": 5,
+      "centrifugal": [
+        [900, 0],
+        [1200, 2],
+        [2000, 12],
+        [5600, 26]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Lucas sheet lists 40561 for 1958-60 Austin-Healey Sprite (also A35, A40). Static: https://mossmotors.com/bugeye-sprite-han5 lists DM2 and 5 deg BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "Midget / Sprite",
+      "engine": "Midget Mk I, Sprite Mk II · 948",
+      "market": "All",
+      "years": "1961–62",
+      "distributor": "Lucas DM2P4 40752A",
+      "static_deg": 4,
+      "centrifugal": [
+        [500, 0],
+        [1000, 10.5],
+        [2600, 24],
+        [4400, 32]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": " Static: https://mossmotors.com/948-sprite-mkii-han6 lists DM2P4 and 4 deg BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "Midget / Sprite",
+      "engine": "Midget Mk I–II, Sprite Mk II · 1098",
+      "market": "All",
+      "years": "1962–66",
+      "distributor": "Lucas 25D4 40919",
+      "static_deg": 5,
+      "centrifugal": [
+        [800, 0],
+        [1800, 21],
+        [4400, 28],
+        [6000, 32]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Vacuum code 5/13/10. Moss shows 8 deg BTDC dynamic at 600 rpm. Static: https://mossmotors.com/sprite-mkiii-han8 and midget-mkii-gan3 list Lucas 25D and 5 deg BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "Midget / Sprite",
+      "engine": "Midget Mk III, Sprite Mk IV · 1275 (12CE/CD/V)",
+      "market": "UK/All",
+      "years": "1967–71",
+      "distributor": "Lucas 25D4 41198",
+      "static_deg": 7,
+      "centrifugal": [
+        [600, 0],
+        [800, 4],
+        [1000, 6],
+        [2000, 12],
+        [3600, 22]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Same curve for 41229 (1971, 12CD/CJ). Moss shows dynamic 10 BTDC at 1000 rpm. A US variant 41229A has a different curve. Static: https://mossmotors.com/midget-mkiii-gan4 lists Lucas 25D and 7 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "Midget / Sprite",
+      "engine": "Midget 1500 · 1493 cc",
+      "market": "All (California static 2 ATDC)",
+      "years": "1975–77",
+      "distributor": "Lucas 45DE4 41646",
+      "static_deg": 10,
+      "centrifugal": [
+        [800, 0],
+        [1500, 6],
+        [1700, 8],
+        [3000, 12],
+        [3500, 14]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Lucas sheet lists the same distributor for the Triumph Spitfire 1500. Vacuum code 5/11/7. Static: https://mossmotors.com/1500-midget-gan6 lists Lucas 45DE4, 10 BTDC [2 ATDC California]. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "MG",
+      "model": "Midget / Sprite",
+      "engine": "Midget 1500 · 1493 cc",
+      "market": "All (California static 2 ATDC)",
+      "years": "1977–80",
+      "distributor": "Lucas 45DE4 41593",
+      "static_deg": 10,
+      "centrifugal": [
+        [850, 0],
+        [1600, 10],
+        [2600, 13],
+        [3200, 14],
+        [5000, 14]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Lucas sheet lists the same distributor for the Triumph Spitfire 1500. Vacuum code 1/20/7. Static: https://mossmotors.com/1500-midget-gan6 lists Lucas 45DE4, 10 BTDC [2 ATDC California]. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Triumph",
+      "model": "Spitfire",
+      "engine": "1500 · 1493 cc",
+      "market": "All (California static 2 ATDC)",
+      "years": "1975–77",
+      "distributor": "Lucas 45DE4 41646",
+      "static_deg": 10,
+      "centrifugal": [
+        [800, 0],
+        [1500, 6],
+        [1700, 8],
+        [3000, 12],
+        [3500, 14]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Lucas sheet lists the same distributor for the MG Midget 1500. Static: https://triumphspitfire.com/maintenance-troubleshooting-pages/tuning-data/ gives 10 BTDC for the 1500 (2 ATDC California up to 1976). Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Triumph",
+      "model": "Spitfire",
+      "engine": "1500 · 1493 cc",
+      "market": "All (California static 2 ATDC)",
+      "years": "1977–80",
+      "distributor": "Lucas 45DE4 41593",
+      "static_deg": 10,
+      "centrifugal": [
+        [850, 0],
+        [1600, 10],
+        [2600, 13],
+        [3200, 14],
+        [5000, 14]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Lucas sheet lists the same distributor for the MG Midget 1500. Static: https://triumphspitfire.com/maintenance-troubleshooting-pages/tuning-data/ gives 10 BTDC for the 1500 (2 ATDC California up to 1976). Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "100-6",
+      "engine": "BN4 · 2639 cc",
+      "market": "All",
+      "years": "1957–58",
+      "distributor": "Lucas DM6 40532A",
+      "static_deg": 6,
+      "centrifugal": [
+        [300, 0],
+        [600, 6],
+        [1000, 16],
+        [3000, 24]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": " Static: https://mossmotors.com/ah-100-6 lists Lucas DM6 and 6 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "100-6",
+      "engine": "BN6 · 2639 cc",
+      "market": "All",
+      "years": "1958–59",
+      "distributor": "Lucas DM6 40581A/B",
+      "static_deg": 6,
+      "centrifugal": [
+        [600, 0],
+        [800, 3],
+        [1000, 9],
+        [4000, 30]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Superseded by 40662. Static: https://mossmotors.com/ah-100-6 lists 6 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "3000",
+      "engine": "Mk I/II (BN7/BT7) · 2912 cc",
+      "market": "All",
+      "years": "1959–64",
+      "distributor": "Lucas DM6 40662A/D",
+      "static_deg": 5,
+      "centrifugal": [
+        [600, 0],
+        [1000, 9],
+        [2300, 26],
+        [4000, 30]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Moss text '5 deg. BTDC (12 deg MK2)' is ambiguous; 5 recorded. Static: https://mossmotors.com/ah-3000-bn7-bt7 lists Lucas DM6A. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "3000",
+      "engine": "Mk II/III (BJ7/BJ8) · 2912 cc",
+      "market": "All",
+      "years": "1963–67",
+      "distributor": "Lucas 25D6 40920A",
+      "static_deg": 10,
+      "centrifugal": [
+        [600, 0],
+        [800, 3],
+        [1300, 15],
+        [4000, 30]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Lucas sheet lists 40920A for 1963-67 3000. Static: https://mossmotors.com/ah-3000-bj7-bj8 lists Lucas 25D6, 10 BTDC, 15 deg dynamic at 600 rpm. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "3000",
+      "engine": "Mk III (BJ8) · 2912 cc",
+      "market": "All",
+      "years": "1964–67",
+      "distributor": "Lucas 25D6 40966A",
+      "static_deg": 10,
+      "centrifugal": [
+        [600, 0],
+        [1100, 4],
+        [1700, 6],
+        [6400, 36]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Alternative sheet entry 40996A for BJ8: 1600/19, 725/5.5, 325/0.5 dist, no advance below 100, vacuum 9/24/8 (crank: [200,0],[650,1],[1450,11],[3200,38]). Static: https://mossmotors.com/ah-3000-bj7-bj8 lists 10 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Triumph",
+      "model": "TR2",
+      "engine": "TR2 · 1991 cc",
+      "market": "All",
+      "years": "1953–55",
+      "distributor": "Lucas DM2P4 40403A/D",
+      "static_deg": 4,
+      "centrifugal": [
+        [150, 0],
+        [400, 2],
+        [1200, 15.5],
+        [5400, 28]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": " Static: https://mossmotors.com/tr2 lists DM2/DM2P4 and 4 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Triumph",
+      "model": "TR3",
+      "engine": "TR3/TR3A · 1991 cc",
+      "market": "All",
+      "years": "1956–59",
+      "distributor": "Lucas DM2P4 40480A",
+      "static_deg": 4,
+      "centrifugal": [
+        [200, 0],
+        [400, 2],
+        [1500, 19],
+        [5400, 30]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": " Static: https://mossmotors.com/tr3 and tr3a list DM2P4 and 4 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Triumph",
+      "model": "TR3",
+      "engine": "TR3A/early TR4 · 1991/2138 cc",
+      "market": "All",
+      "years": "1960",
+      "distributor": "Lucas DM2P4 40698A",
+      "static_deg": 4,
+      "centrifugal": [
+        [450, 0],
+        [700, 3],
+        [1500, 19],
+        [5400, 28]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": " Static: https://mossmotors.com/tr4-early lists DM2P4 and 4 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Triumph",
+      "model": "TR4",
+      "engine": "TR4 · 2138 cc",
+      "market": "All",
+      "years": "1961–62",
+      "distributor": "Lucas DM2P4 40734A",
+      "static_deg": 4,
+      "centrifugal": [
+        [500, 0],
+        [900, 9],
+        [3100, 24],
+        [5600, 30]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": " Static: https://mossmotors.com/tr4-early lists 4 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Triumph",
+      "model": "TR4",
+      "engine": "TR4A · 2138 cc",
+      "market": "All",
+      "years": "1965–67",
+      "distributor": "Lucas 25D4 40795A",
+      "static_deg": 4,
+      "centrifugal": [
+        [450, 0],
+        [700, 2],
+        [1200, 12],
+        [2400, 20]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": " Static: https://mossmotors.com/tr4a-i-r-s lists Lucas 25D4 and 4 BTDC. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Triumph",
+      "model": "TR6",
+      "engine": "PI · 2498 cc",
+      "market": "UK/Europe",
+      "years": "1969–73",
+      "distributor": "Lucas 22D6 41306 (Stanpart 308460)",
+      "static_deg": 10,
+      "centrifugal": [
+        [900, 1],
+        [1700, 10],
+        [3000, 14],
+        [5000, 20],
+        [6000, 20]
+      ],
+      "includes_static": "no",
+      "source": "https://www.manualslib.com/manual/953301/Triumph-Tr6-Pi.html?page=465",
+      "confidence": "likely",
+      "notes": "Factory TR6 PI workshop manual (scan, page read via manualslib). Table gives distributor and crank columns; crank rpm = 2x distributor. Points are midpoints of the manual's min-max bands (900: 0-2, 1700: 8-12, 3000: 12-16, 5000: 18-22, 6000: 18-22); no advance below 750 crank rpm. Static 10 from Moss TR6 page, not from this manual. CONTRADICTION: the Lucas sheet row for 41306A shows 12 deg at 1500 dist rpm where the manual shows 6-8."
+    },
+    {
+      "make": "Triumph",
+      "model": "TR6",
+      "engine": "PI · 2498 cc",
+      "market": "UK/Europe",
+      "years": "unclear (manual sheet 5)",
+      "distributor": "Lucas 22D6 41352 (Stanpart 217521)",
+      "static_deg": 10,
+      "centrifugal": [
+        [1300, 4.5],
+        [1800, 15.5],
+        [2200, 19],
+        [4400, 26],
+        [5600, 28]
+      ],
+      "includes_static": "no",
+      "source": "https://www.manualslib.com/manual/953301/Triumph-Tr6-Pi.html?page=466",
+      "confidence": "likely",
+      "notes": "Factory TR6 PI workshop manual scan. Midpoints of min-max bands (1300: 2-7, 1800: 13-18, 2200: 17-21, 4400: 24-28 (value OCR-damaged, read as 28), 5600: 26-30); no advance below 1000 crank rpm. Year not stated. Static 10 from Moss TR6 page."
+    },
+    {
+      "make": "Triumph",
+      "model": "GT6",
+      "engine": "Mk1 · 1998 cc",
+      "market": "All",
+      "years": "1966–68",
+      "distributor": "Lucas 22D6 41168A",
+      "static_deg": 13,
+      "centrifugal": [
+        [500, 0],
+        [1050, 0.5],
+        [2300, 11],
+        [6400, 18]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Static 13 for 100 octane, 7 for 97 octane; the source table is a community compilation that warns of inconsistencies between sources. Vacuum 6/18/10. Static: https://triumphspitfire.com/maintenance-troubleshooting-pages/tuning-data/ Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Jaguar",
+      "model": "XK150",
+      "engine": "3.4 · 3442 cc (8:1)",
+      "market": "All",
+      "years": "1957–61",
+      "distributor": "Lucas DMBZ6A 40576A/D",
+      "static_deg": 6,
+      "centrifugal": [
+        [550, 0],
+        [900, 4],
+        [2000, 22],
+        [6400, 36]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Moss gives 5 deg for 9:1 and 6 deg for 8:1. Static: https://mossmotors.com/jaguar-xk150 lists '9:1 5 deg.BTDC, 8:1 6 deg. BTDC'. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Jaguar",
+      "model": "E-type",
+      "engine": "3.8 Series 1 · 3781 cc",
+      "market": "All",
+      "years": "1961–64",
+      "distributor": "Lucas DMBZ6A 40617A/D",
+      "static_deg": 10,
+      "centrifugal": [
+        [650, 0],
+        [900, 2.5],
+        [1700, 16],
+        [4000, 22]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Static 10 for 9:1, 9 for 8:1. Vacuum 6/20/4.5. Static: https://mossmotors.com/jaguar-3-8-e-type lists '8:1 9 deg. BTDC, 9:1 10 deg. BTDC'. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    },
+    {
+      "make": "Jaguar",
+      "model": "E-type",
+      "engine": "4.2 Series 1 · 4235 cc",
+      "market": "All",
+      "years": "1964–68",
+      "distributor": "Lucas 22D6 41060A",
+      "static_deg": 10,
+      "centrifugal": [
+        [600, 0],
+        [1050, 3],
+        [1600, 14],
+        [4600, 19]
+      ],
+      "includes_static": "no",
+      "source": "https://mgaguru.com/mgtech/ignition/pdf/lucas_distributor_specs.pdf",
+      "confidence": "unverified",
+      "notes": "Lucas lists 41060A for 1966-69 4.2 E-type and Mk X; static 10 for 9:1, 9 for 8:1. Static: https://mossmotors.com/jaguar-4-2-e-type lists '8:1 9 deg. BTDC, 9:1 10 deg. BTDC'. Lucas data sheet gives distributor degrees at distributor rpm; doubled to crank degrees at crank rpm (assumed distributor units, confirmed for 41234/41264/41339/41370 by matching crank figures on mgb-stuff.org.uk). The [rpm,0] point is the sheet's 'no advance below' speed. Sheet values are mechanical advance only (static not included)."
+    }
+  ]
+}

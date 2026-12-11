@@ -1,0 +1,12 @@
+[Unit]
+Description=123 On Pi boot splash
+# as early as the root file system allows; it waits for the display itself
+DefaultDependencies=no
+
+[Service]
+Type=simple
+RemainAfterExit=yes
+ExecStart=/bin/sh @REPO@/deploy/splash.sh
+
+[Install]
+WantedBy=sysinit.target

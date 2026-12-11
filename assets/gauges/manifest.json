@@ -1,0 +1,1549 @@
+{
+ "gauges": {
+  "tach": {
+   "id": "tach",
+   "size": 1400,
+   "min": 0,
+   "max": 7000,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.04429,
+    "h": 0.47714,
+    "pivot_y": 0.78293
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.06857,
+    "h": 0.49714,
+    "pivot_y": 0.77299
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.2025,
+    "w": 0.22,
+    "h": 0.1,
+    "right": 0.0925,
+    "font": 0.05668,
+    "digits": 4,
+    "decimals": 0,
+    "step": 50,
+    "ghost": "8888",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "----"
+    ],
+    [
+     0,
+     "!!!0"
+    ],
+    [
+     7000,
+     "7000"
+    ],
+    [
+     2590.0,
+     "2600"
+    ],
+    [
+     3534.3,
+     "3550"
+    ],
+    [
+     3525.0,
+     "3550"
+    ],
+    [
+     70999,
+     "----"
+    ],
+    [
+     -1.0,
+     "!!!0"
+    ],
+    [
+     -0.04,
+     "!!!0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     3500.0,
+     0.0
+    ],
+    [
+     7000,
+     135.0
+    ],
+    [
+     7001,
+     135.0
+    ]
+   ]
+  },
+  "advance": {
+   "id": "advance",
+   "size": 720,
+   "min": 0,
+   "max": 50,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.29,
+    "w": 0.32,
+    "h": 0.15,
+    "right": 0.14250000000000002,
+    "font": 0.09,
+    "digits": 3,
+    "decimals": 1,
+    "step": 0.1,
+    "ghost": "88.8",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "--.-"
+    ],
+    [
+     0,
+     "!0.0"
+    ],
+    [
+     50,
+     "50.0"
+    ],
+    [
+     18.5,
+     "18.5"
+    ],
+    [
+     25.245,
+     "25.2"
+    ],
+    [
+     25.05,
+     "25.1"
+    ],
+    [
+     1499,
+     "--.-"
+    ],
+    [
+     -1.0,
+     "-1.0"
+    ],
+    [
+     -0.04,
+     "!0.0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     25.0,
+     0.0
+    ],
+    [
+     50,
+     135.0
+    ],
+    [
+     51,
+     135.0
+    ]
+   ]
+  },
+  "vacuum": {
+   "id": "vacuum",
+   "size": 720,
+   "min": 0,
+   "max": 30,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.29,
+    "w": 0.32,
+    "h": 0.15,
+    "right": 0.14250000000000002,
+    "font": 0.09,
+    "digits": 3,
+    "decimals": 1,
+    "step": 0.1,
+    "ghost": "88.8",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "--.-"
+    ],
+    [
+     0,
+     "!0.0"
+    ],
+    [
+     30,
+     "30.0"
+    ],
+    [
+     11.1,
+     "11.1"
+    ],
+    [
+     15.147,
+     "15.1"
+    ],
+    [
+     15.05,
+     "15.1"
+    ],
+    [
+     1299,
+     "--.-"
+    ],
+    [
+     -1.0,
+     "-1.0"
+    ],
+    [
+     -0.04,
+     "!0.0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     15.0,
+     0.0
+    ],
+    [
+     30,
+     135.0
+    ],
+    [
+     31,
+     135.0
+    ]
+   ]
+  },
+  "volts": {
+   "id": "volts",
+   "size": 720,
+   "min": 8,
+   "max": 16,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 8,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.29,
+    "w": 0.32,
+    "h": 0.15,
+    "right": 0.14250000000000002,
+    "font": 0.09,
+    "digits": 3,
+    "decimals": 1,
+    "step": 0.1,
+    "ghost": "88.8",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "--.-"
+    ],
+    [
+     8,
+     "!8.0"
+    ],
+    [
+     16,
+     "16.0"
+    ],
+    [
+     10.96,
+     "11.0"
+    ],
+    [
+     12.039200000000001,
+     "12.0"
+    ],
+    [
+     12.05,
+     "12.1"
+    ],
+    [
+     1159,
+     "--.-"
+    ],
+    [
+     -1.0,
+     "-1.0"
+    ],
+    [
+     -0.04,
+     "!0.0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     7,
+     -135.0
+    ],
+    [
+     8,
+     -135.0
+    ],
+    [
+     12.0,
+     0.0
+    ],
+    [
+     16,
+     135.0
+    ],
+    [
+     17,
+     135.0
+    ]
+   ]
+  },
+  "coil": {
+   "id": "coil",
+   "size": 720,
+   "min": 0,
+   "max": 6,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.29,
+    "w": 0.32,
+    "h": 0.15,
+    "right": 0.14250000000000002,
+    "font": 0.09,
+    "digits": 2,
+    "decimals": 1,
+    "step": 0.1,
+    "ghost": "8.8",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "-.-"
+    ],
+    [
+     0,
+     "0.0"
+    ],
+    [
+     6,
+     "6.0"
+    ],
+    [
+     2.2199999999999998,
+     "2.2"
+    ],
+    [
+     3.0294,
+     "3.0"
+    ],
+    [
+     3.0500000000000003,
+     "3.1"
+    ],
+    [
+     1059,
+     "-.-"
+    ],
+    [
+     -1.0,
+     "-.-"
+    ],
+    [
+     -0.04,
+     "0.0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     3.0,
+     0.0
+    ],
+    [
+     6,
+     135.0
+    ],
+    [
+     7,
+     135.0
+    ]
+   ]
+  },
+  "temp": {
+   "id": "temp",
+   "size": 720,
+   "min": 0,
+   "max": 120,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.29,
+    "w": 0.32,
+    "h": 0.15,
+    "right": 0.14250000000000002,
+    "font": 0.09,
+    "digits": 3,
+    "decimals": 0,
+    "step": 1,
+    "ghost": "888",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "---"
+    ],
+    [
+     0,
+     "!!0"
+    ],
+    [
+     120,
+     "120"
+    ],
+    [
+     44.4,
+     "!44"
+    ],
+    [
+     60.588,
+     "!61"
+    ],
+    [
+     60.5,
+     "!61"
+    ],
+    [
+     2199,
+     "---"
+    ],
+    [
+     -1.0,
+     "!-1"
+    ],
+    [
+     -0.04,
+     "!!0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     60.0,
+     0.0
+    ],
+    [
+     120,
+     135.0
+    ],
+    [
+     121,
+     135.0
+    ]
+   ]
+  }
+ },
+ "lamp": {
+  "states": {
+   "off": "lamp_off.png",
+   "red": "lamp_red.png",
+   "amber": "lamp_amber.png",
+   "blue": "lamp_blue.png",
+   "green": "lamp_green.png"
+  },
+  "place": {
+   "cx": 1110,
+   "cy": 548,
+   "diameter": 60
+  }
+ },
+ "fascia": "fascia.jpg",
+ "light": [
+  -0.4479,
+  -0.647,
+  0.6171
+ ],
+ "recess": {
+  "file": "recess.png",
+  "scale": 1.2,
+  "offset": [
+   0.02,
+   0.03
+  ]
+ },
+ "fonts": {
+  "lcd": {
+   "file": "../fonts/DSEG7Classic-Bold.ttf",
+   "family": "DSEG7 Classic",
+   "postscript": "DSEG7Classic-Bold"
+  },
+  "status": {
+   "file": "../fonts/BarlowSemiCondensed-Medium.ttf",
+   "family": "Barlow Semi Condensed",
+   "postscript": "BarlowSemiCondensed-Medium"
+  }
+ },
+ "base": [
+  1280,
+  720
+ ],
+ "layout": [
+  {
+   "id": "tach",
+   "cx": 355,
+   "cy": 360,
+   "diameter": 670
+  },
+  {
+   "id": "advance",
+   "cx": 838,
+   "cy": 122,
+   "diameter": 228
+  },
+  {
+   "id": "vacuum",
+   "cx": 1110,
+   "cy": 122,
+   "diameter": 228
+  },
+  {
+   "id": "volts",
+   "cx": 838,
+   "cy": 360,
+   "diameter": 228
+  },
+  {
+   "id": "coil",
+   "cx": 1110,
+   "cy": 360,
+   "diameter": 228
+  },
+  {
+   "id": "temp",
+   "cx": 838,
+   "cy": 598,
+   "diameter": 228
+  }
+ ],
+ "status_panel": {
+  "cx": 1110,
+  "headline_y": 602,
+  "detail_y": 632,
+  "width": 236,
+  "headline_px": 21,
+  "detail_px": 15
+ },
+ "fascia_night": "fascia_night.jpg",
+ "palette": {
+  "dial": [
+   {
+    "id": "black",
+    "name": "Black",
+    "rgb": [
+     47,
+     48,
+     51
+    ]
+   },
+   {
+    "id": "ivory",
+    "name": "Ivory",
+    "rgb": [
+     230,
+     222,
+     198
+    ]
+   },
+   {
+    "id": "silver",
+    "name": "Silver",
+    "rgb": [
+     186,
+     188,
+     192
+    ]
+   },
+   {
+    "id": "green",
+    "name": "BRG",
+    "rgb": [
+     28,
+     66,
+     44
+    ]
+   },
+   {
+    "id": "burgundy",
+    "name": "Burgundy",
+    "rgb": [
+     92,
+     22,
+     28
+    ]
+   },
+   {
+    "id": "navy",
+    "name": "Navy",
+    "rgb": [
+     26,
+     36,
+     78
+    ]
+   }
+  ],
+  "ink": [
+   {
+    "id": "cream",
+    "name": "Cream",
+    "rgb": [
+     233,
+     226,
+     204
+    ]
+   },
+   {
+    "id": "white",
+    "name": "White",
+    "rgb": [
+     245,
+     245,
+     242
+    ]
+   },
+   {
+    "id": "black",
+    "name": "Black",
+    "rgb": [
+     24,
+     24,
+     24
+    ]
+   },
+   {
+    "id": "amber",
+    "name": "Amber",
+    "rgb": [
+     238,
+     160,
+     48
+    ]
+   },
+   {
+    "id": "red",
+    "name": "Red",
+    "rgb": [
+     214,
+     52,
+     40
+    ]
+   },
+   {
+    "id": "green",
+    "name": "Green",
+    "rgb": [
+     150,
+     225,
+     150
+    ]
+   }
+  ],
+  "default": {
+   "dial": "black",
+   "ink": "cream"
+  },
+  "night_tint": [
+   1.0,
+   0.7,
+   0.36
+  ],
+  "min_contrast": 3.0,
+  "dial_shade": 0.8
+ },
+ "check_lamp": {
+  "states": {
+   "off": "check_off.png",
+   "red": "check_red.png"
+  },
+  "place": {
+   "cx": 46,
+   "cy": 674,
+   "diameter": 56
+  }
+ },
+ "gauges_big": {
+  "advance": {
+   "id": "advance_big",
+   "size": 720,
+   "min": 0,
+   "max": 50,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.2025,
+    "w": 0.22,
+    "h": 0.1,
+    "right": 0.0925,
+    "font": 0.06,
+    "digits": 3,
+    "decimals": 1,
+    "step": 0.1,
+    "ghost": "88.8",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "--.-"
+    ],
+    [
+     0,
+     "!0.0"
+    ],
+    [
+     50,
+     "50.0"
+    ],
+    [
+     18.5,
+     "18.5"
+    ],
+    [
+     25.245,
+     "25.2"
+    ],
+    [
+     25.05,
+     "25.1"
+    ],
+    [
+     1499,
+     "--.-"
+    ],
+    [
+     -1.0,
+     "-1.0"
+    ],
+    [
+     -0.04,
+     "!0.0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     25.0,
+     0.0
+    ],
+    [
+     50,
+     135.0
+    ],
+    [
+     51,
+     135.0
+    ]
+   ]
+  },
+  "vacuum": {
+   "id": "vacuum_big",
+   "size": 720,
+   "min": 0,
+   "max": 30,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.2025,
+    "w": 0.22,
+    "h": 0.1,
+    "right": 0.0925,
+    "font": 0.06,
+    "digits": 3,
+    "decimals": 1,
+    "step": 0.1,
+    "ghost": "88.8",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "--.-"
+    ],
+    [
+     0,
+     "!0.0"
+    ],
+    [
+     30,
+     "30.0"
+    ],
+    [
+     11.1,
+     "11.1"
+    ],
+    [
+     15.147,
+     "15.1"
+    ],
+    [
+     15.05,
+     "15.1"
+    ],
+    [
+     1299,
+     "--.-"
+    ],
+    [
+     -1.0,
+     "-1.0"
+    ],
+    [
+     -0.04,
+     "!0.0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     15.0,
+     0.0
+    ],
+    [
+     30,
+     135.0
+    ],
+    [
+     31,
+     135.0
+    ]
+   ]
+  },
+  "volts": {
+   "id": "volts_big",
+   "size": 720,
+   "min": 8,
+   "max": 16,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 8,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.2025,
+    "w": 0.22,
+    "h": 0.1,
+    "right": 0.0925,
+    "font": 0.06,
+    "digits": 3,
+    "decimals": 1,
+    "step": 0.1,
+    "ghost": "88.8",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "--.-"
+    ],
+    [
+     8,
+     "!8.0"
+    ],
+    [
+     16,
+     "16.0"
+    ],
+    [
+     10.96,
+     "11.0"
+    ],
+    [
+     12.039200000000001,
+     "12.0"
+    ],
+    [
+     12.05,
+     "12.1"
+    ],
+    [
+     1159,
+     "--.-"
+    ],
+    [
+     -1.0,
+     "-1.0"
+    ],
+    [
+     -0.04,
+     "!0.0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     7,
+     -135.0
+    ],
+    [
+     8,
+     -135.0
+    ],
+    [
+     12.0,
+     0.0
+    ],
+    [
+     16,
+     135.0
+    ],
+    [
+     17,
+     135.0
+    ]
+   ]
+  },
+  "coil": {
+   "id": "coil_big",
+   "size": 720,
+   "min": 0,
+   "max": 6,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.2025,
+    "w": 0.22,
+    "h": 0.1,
+    "right": 0.0925,
+    "font": 0.06,
+    "digits": 2,
+    "decimals": 1,
+    "step": 0.1,
+    "ghost": "8.8",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "-.-"
+    ],
+    [
+     0,
+     "0.0"
+    ],
+    [
+     6,
+     "6.0"
+    ],
+    [
+     2.2199999999999998,
+     "2.2"
+    ],
+    [
+     3.0294,
+     "3.0"
+    ],
+    [
+     3.0500000000000003,
+     "3.1"
+    ],
+    [
+     1059,
+     "-.-"
+    ],
+    [
+     -1.0,
+     "-.-"
+    ],
+    [
+     -0.04,
+     "0.0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     3.0,
+     0.0
+    ],
+    [
+     6,
+     135.0
+    ],
+    [
+     7,
+     135.0
+    ]
+   ]
+  },
+  "temp": {
+   "id": "temp_big",
+   "size": 720,
+   "min": 0,
+   "max": 120,
+   "start_deg": -135.0,
+   "sweep_deg": 270.0,
+   "needle": {
+    "file": "needle.png",
+    "w": 0.05278,
+    "h": 0.48333,
+    "pivot_y": 0.77874
+   },
+   "needle_shadow": {
+    "file": "needle_shadow.png",
+    "w": 0.07222,
+    "h": 0.50139,
+    "pivot_y": 0.77008
+   },
+   "night": {
+    "face": "face_night.png",
+    "needle": "needle_night.png",
+    "overlay": "overlay_night.png"
+   },
+   "layers": {
+    "dial": "dial.png",
+    "print": "print.png",
+    "ink": "ink.png",
+    "print_night": "print_night.png",
+    "ink_night": "ink_night.png"
+   },
+   "rest": 0,
+   "shadow_offset": [
+    0.0152,
+    0.022
+   ],
+   "lcd": {
+    "cy": 0.2025,
+    "w": 0.22,
+    "h": 0.1,
+    "right": 0.0925,
+    "font": 0.06,
+    "digits": 3,
+    "decimals": 0,
+    "step": 1,
+    "ghost": "888",
+    "ink": [
+     24,
+     28,
+     22
+    ],
+    "ghost_alpha": 0.07
+   },
+   "lcd_samples": [
+    [
+     null,
+     "---"
+    ],
+    [
+     0,
+     "!!0"
+    ],
+    [
+     120,
+     "120"
+    ],
+    [
+     44.4,
+     "!44"
+    ],
+    [
+     60.588,
+     "!61"
+    ],
+    [
+     60.5,
+     "!61"
+    ],
+    [
+     2199,
+     "---"
+    ],
+    [
+     -1.0,
+     "!-1"
+    ],
+    [
+     -0.04,
+     "!!0"
+    ]
+   ],
+   "angle_samples": [
+    [
+     -1,
+     -135.0
+    ],
+    [
+     0,
+     -135.0
+    ],
+    [
+     60.0,
+     0.0
+    ],
+    [
+     120,
+     135.0
+    ],
+    [
+     121,
+     135.0
+    ]
+   ]
+  }
+ },
+ "portrait": {
+  "base": [
+   720,
+   1280
+  ],
+  "layout": [
+   {
+    "id": "tach",
+    "cx": 360,
+    "cy": 360,
+    "diameter": 670
+   },
+   {
+    "id": "advance",
+    "cx": 125,
+    "cy": 840,
+    "diameter": 220
+   },
+   {
+    "id": "vacuum",
+    "cx": 360,
+    "cy": 840,
+    "diameter": 220
+   },
+   {
+    "id": "volts",
+    "cx": 595,
+    "cy": 840,
+    "diameter": 220
+   },
+   {
+    "id": "coil",
+    "cx": 125,
+    "cy": 1080,
+    "diameter": 220
+   },
+   {
+    "id": "temp",
+    "cx": 360,
+    "cy": 1080,
+    "diameter": 220
+   }
+  ],
+  "lamp": {
+   "cx": 595,
+   "cy": 1030,
+   "diameter": 60
+  },
+  "check_lamp": {
+   "cx": 46,
+   "cy": 1234,
+   "diameter": 56
+  },
+  "status_panel": {
+   "cx": 595,
+   "headline_y": 1084,
+   "detail_y": 1114,
+   "width": 220,
+   "headline_px": 21,
+   "detail_px": 15
+  }
+ }
+}

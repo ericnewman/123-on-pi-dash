@@ -1,0 +1,2219 @@
+{
+ "_doc": "Shared by Python (tests/) and Swift (apple/Tune123Kit/Tests). Frames under 'decode' are real-unit frames annotated by the iafilius simulator author.",
+ "decode": [
+  {
+   "hex": "3030415120",
+   "field": "rpm",
+   "value": 500,
+   "tol": 0.01
+  },
+  {
+   "hex": "3031344520",
+   "field": "rpm",
+   "value": 1000,
+   "tol": 0.01
+  },
+  {
+   "hex": "3035304520",
+   "field": "rpm",
+   "value": 4000,
+   "tol": 0.01
+  },
+  {
+   "hex": "3141315320",
+   "field": "advance_deg",
+   "value": 32.2,
+   "tol": 0.01
+  },
+  {
+   "hex": "3141466820",
+   "field": "advance_deg",
+   "value": 35.0,
+   "tol": 0.01
+  },
+  {
+   "hex": "3235455C20",
+   "field": "map_kpa",
+   "value": 94,
+   "tol": 0.01
+  },
+  {
+   "hex": "3531304620",
+   "field": "current_a",
+   "value": 1.85,
+   "tol": 0.01
+  },
+  {
+   "hex": "313433480d",
+   "field": "advance_deg",
+   "value": 13.4,
+   "tol": 0.01,
+   "why": "CR-terminated, NUS garage capture"
+  },
+  {
+   "hex": "3431304520",
+   "field": "tuning_raw",
+   "value": 16,
+   "tol": 0.01,
+   "why": "Eric's unit when not tuning"
+  }
+ ],
+ "unknown_ids": [
+  66,
+  127
+ ],
+ "corrupt": [
+  {
+   "hex": "3030415220",
+   "why": "checksum"
+  },
+  {
+   "hex": "3030415121",
+   "why": "terminator"
+  },
+  {
+   "hex": "3030675120",
+   "why": "non-hex digit"
+  },
+  {
+   "hex": "30304151",
+   "why": "short"
+  }
+ ],
+ "encode_roundtrip": [
+  {
+   "id": 48,
+   "value": 850,
+   "tol": 25
+  },
+  {
+   "id": 49,
+   "value": 12.4,
+   "tol": 0.1
+  },
+  {
+   "id": 50,
+   "value": 35,
+   "tol": 0.5
+  },
+  {
+   "id": 51,
+   "value": -5,
+   "tol": 0.5
+  },
+  {
+   "id": 65,
+   "value": 14.1,
+   "tol": 0.12
+  },
+  {
+   "id": 53,
+   "value": 3.5,
+   "tol": 0.06
+  }
+ ],
+ "encode_clamp": [
+  {
+   "id": 48,
+   "value": 99999,
+   "raw": 255
+  },
+  {
+   "id": 51,
+   "value": -100,
+   "raw": 0
+  }
+ ],
+ "default_curve": [
+  {
+   "rpm": 500,
+   "map_kpa": 100,
+   "advance": 10
+  },
+  {
+   "rpm": 1600,
+   "map_kpa": 100,
+   "advance": 18
+  },
+  {
+   "rpm": 1000,
+   "map_kpa": 20,
+   "advance": 12
+  },
+  {
+   "rpm": 2000,
+   "map_kpa": 20,
+   "advance": 34
+  },
+  {
+   "rpm": 3750,
+   "map_kpa": 47.5,
+   "advance": 39
+  }
+ ],
+ "file_curve": {
+  "file": "test_curve.123",
+  "vacuum_start_rpm": 1500,
+  "first_advance_point": [
+   500,
+   3
+  ],
+  "cases": [
+   {
+    "rpm": 4200,
+    "map_kpa": 100,
+    "advance": 36
+   },
+   {
+    "rpm": 2000,
+    "map_kpa": 25,
+    "advance": 25.9
+   },
+   {
+    "rpm": 1000,
+    "map_kpa": 25,
+    "advance": 6
+   }
+  ]
+ },
+ "stream": [
+  {
+   "why": "frame split across notifications",
+   "chunks": [
+    "303131",
+    "422031",
+    "33455920"
+   ],
+   "frames": [
+    "3031314220",
+    "3133455920"
+   ],
+   "skipped": 0
+  },
+  {
+   "why": "curve block reply, then frames",
+   "chunks": [
+    "0d3130400d464620464620304120303020304520",
+    "303020313020303020313420313420314520334320323420353520334320393620313020334620330d3232334720",
+    "3031314220"
+   ],
+   "frames": [
+    "3232334720",
+    "3031314220"
+   ],
+   "skipped": 61
+  },
+  {
+   "why": "11@ security reply is discarded",
+   "chunks": [
+    "0d3131400d303020303020303020303020303020",
+    "3030203337203338203333203332203330203330200d",
+    "4134305520"
+   ],
+   "frames": [
+    "4134305520"
+   ],
+   "skipped": 42
+  },
+  {
+   "why": "version reply then frame in one notification",
+   "chunks": [
+    "76400d34333439373434312d31302d3435203133455920"
+   ],
+   "frames": [
+    "3133455920"
+   ],
+   "skipped": 18
+  },
+  {
+   "why": "corrupt frame skipped, stream resyncs",
+   "chunks": [
+    "30304152203031314220243232334720"
+   ],
+   "frames": [
+    "3031314220",
+    "3232334720"
+   ],
+   "skipped": 6
+  },
+  {
+   "why": "every tenth NUS frame ends in CR (garage capture)",
+   "chunks": [
+    "3431304520313433",
+    "480d3235364d20"
+   ],
+   "frames": [
+    "3431304520",
+    "313433480d",
+    "3235364d20"
+   ],
+   "skipped": 0
+  }
+ ],
+ "_doc_stream": "BRSP byte-stream cases: notifications (chunks) -> live frames. Reply formats follow the iafilius simulator; the 11@ security block must never surface.",
+ "link": {
+  "bt_unavailable": {
+   "headline": "BLUETOOTH OFF",
+   "lamp": "red"
+  },
+  "searching": {
+   "headline": "SEARCHING",
+   "lamp": "amber"
+  },
+  "connecting": {
+   "headline": "CONNECTING",
+   "lamp": "amber"
+  },
+  "starting": {
+   "headline": "STARTING",
+   "lamp": "amber"
+  },
+  "live": {
+   "headline": "LIVE",
+   "lamp": "green"
+  },
+  "no_data": {
+   "headline": "NO DATA",
+   "lamp": "red"
+  },
+  "retrying": {
+   "headline": "RECONNECTING",
+   "lamp": "amber"
+  },
+  "simulated": {
+   "headline": "SIMULATED",
+   "lamp": "off"
+  },
+  "replay": {
+   "headline": "REPLAY",
+   "lamp": "off"
+  },
+  "stopped": {
+   "headline": "STOPPED",
+   "lamp": "red"
+  },
+  "shutting_down": {
+   "headline": "KEY OFF",
+   "lamp": "amber"
+  }
+ },
+ "brsp": {
+  "handshake": [
+   "0d",
+   "3130400d",
+   "3131400d",
+   "3132400d",
+   "3133400d",
+   "76400d"
+  ],
+  "keepalive": "24",
+  "_doc": "Only these may ever be written to the 123 (read-only requests)."
+ },
+ "timing": {
+  "_doc": "Engine ranges, timing flags and the assessment (tune123/timing.py, TimingCheck.swift, TimingAssessment.swift). Engines are ids from assets/engines.json; curve 'default' is default_curve; custom is a reference curve. Readings use rpm, advance, map_kpa, volts, temp_c; flag steps give seconds since the first. An optional calibration ({strobe_offset_deg, volts_offset, baro_kpa}) applies to the checker; readings may carry tuning.",
+  "bands": [
+   {
+    "engine": "MG MGB 18V 846/847",
+    "rpm": 3400,
+    "band": [
+     9,
+     22
+    ]
+   },
+   {
+    "engine": "MG MGB 18V 846/847",
+    "rpm": 2000,
+    "band": null
+   },
+   {
+    "engine": "MG MGB 18V 846/847",
+    "rpm": 6000,
+    "band": [
+     19,
+     32
+    ]
+   },
+   {
+    "engine": "MG MGB 18V 846/847",
+    "rpm": 7000,
+    "band": null
+   },
+   {
+    "engine": "MG MGB *",
+    "rpm": 2500,
+    "band": null
+   }
+  ],
+  "band_contains": [
+   {
+    "engine": "MG MGB *",
+    "rpm": 3400,
+    "values": [
+     9,
+     30
+    ]
+   }
+  ],
+  "published_points": [
+   {
+    "engine": "MG MGB 18V 846/847",
+    "rpm": 3400,
+    "y": [
+     12,
+     19
+    ]
+   },
+   {
+    "engine": "MG MGB *",
+    "rpm": null,
+    "y": []
+   }
+  ],
+  "curve_outside": [
+   {
+    "engine": "MG MGB 18V 846/847",
+    "curve": "default",
+    "rpm": 3000,
+    "advance": 28
+   },
+   {
+    "engine": "MG MGB *",
+    "curve": "default",
+    "rpm": null
+   }
+  ],
+  "rpm_only": [
+   {
+    "engine": "MG MGB *",
+    "curve": "default",
+    "reading": {
+     "rpm": 3000,
+     "advance": 40,
+     "map_kpa": 30
+    },
+    "expect": 28
+   },
+   {
+    "engine": "MG MGB *",
+    "curve": "default",
+    "reading": {
+     "rpm": 1000,
+     "advance": 12,
+     "map_kpa": 30
+    },
+    "expect": 12
+   },
+   {
+    "engine": "MG MGB 18V 846/847",
+    "curve": null,
+    "reading": {
+     "rpm": 3400,
+     "advance": 30,
+     "map_kpa": 60
+    },
+    "expect": null
+   },
+   {
+    "engine": "MG MGB *",
+    "curve": "default",
+    "calibration": {
+     "strobe_offset_deg": 2
+    },
+    "reading": {
+     "rpm": 3000,
+     "advance": 40,
+     "map_kpa": 30
+    },
+    "expect": 30
+   }
+  ],
+  "out_of_range": [
+   {
+    "engine": "MG MGB 18V 846/847",
+    "curve": null,
+    "reading": {
+     "rpm": 3400,
+     "advance": 30,
+     "map_kpa": 100
+    },
+    "expect": true
+   },
+   {
+    "engine": "MG MGB 18V 846/847",
+    "curve": null,
+    "reading": {
+     "rpm": 3400,
+     "advance": 20,
+     "map_kpa": 100
+    },
+    "expect": false
+   },
+   {
+    "engine": "MG MGB 18V 846/847",
+    "curve": null,
+    "reading": {
+     "rpm": 3400,
+     "advance": 30,
+     "map_kpa": 60
+    },
+    "expect": false
+   }
+  ],
+  "flag_sequences": [
+   {
+    "name": "held then cleared",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "temp_c": 97
+      },
+      "kinds": []
+     },
+     {
+      "t": 3,
+      "reading": {
+       "temp_c": 97
+      },
+      "kinds": [
+       "unitHot"
+      ]
+     },
+     {
+      "t": 4,
+      "reading": {
+       "temp_c": 80
+      },
+      "kinds": []
+     },
+     {
+      "t": 5,
+      "reading": {
+       "temp_c": 97
+      },
+      "kinds": []
+     }
+    ]
+   },
+   {
+    "name": "loaded curve outside the range, no hold",
+    "engine": "MG MGB 18V 846/847",
+    "curve": "default",
+    "steps": [
+     {
+      "t": 0,
+      "reading": {},
+      "kinds": [
+       "curveOutsideRange"
+      ],
+      "messages": [
+       "Check the loaded curve: 28.0° at 3000 rpm with vacuum off. Published figures for 18V 846/847 allow 7–20° there."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "reading off the loaded curve",
+    "engine": null,
+    "curve": "default",
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 3000,
+       "advance": 31,
+       "map_kpa": 100
+      },
+      "kinds": []
+     },
+     {
+      "t": 3,
+      "reading": {
+       "rpm": 3000,
+       "advance": 31,
+       "map_kpa": 100
+      },
+      "kinds": [
+       "offCurve"
+      ]
+     },
+     {
+      "t": 4,
+      "reading": {
+       "rpm": 3000,
+       "advance": 28.4,
+       "map_kpa": 100
+      },
+      "kinds": []
+     }
+    ]
+   },
+   {
+    "name": "advance outside the range without a curve",
+    "engine": "MG MGB 18V 846/847",
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 3400,
+       "advance": 30,
+       "map_kpa": 100
+      },
+      "kinds": []
+     },
+     {
+      "t": 3,
+      "reading": {
+       "rpm": 3400,
+       "advance": 30,
+       "map_kpa": 100
+      },
+      "kinds": [
+       "advanceOutsideRange"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "low idle vacuum needs eight seconds",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 60.6633
+      },
+      "kinds": []
+     },
+     {
+      "t": 5,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 60.6633
+      },
+      "kinds": []
+     },
+     {
+      "t": 8,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 60.6633
+      },
+      "kinds": [
+       "idleVacuumLow"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "low charging needs ten seconds",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 60,
+       "volts": 12.5
+      },
+      "kinds": []
+     },
+     {
+      "t": 10,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 60,
+       "volts": 12.5
+      },
+      "kinds": [
+       "chargingLow"
+      ],
+      "messages": [
+       "Check the charging system: 12.5 V at 2000 rpm. A charging system usually holds 13.5–14.5 V."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "voltage trim lifts a low reading",
+    "engine": null,
+    "curve": null,
+    "calibration": {
+     "volts_offset": 0.8
+    },
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 60,
+       "volts": 12.5
+      },
+      "kinds": []
+     },
+     {
+      "t": 10,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 60,
+       "volts": 12.5
+      },
+      "kinds": []
+     }
+    ]
+   },
+   {
+    "name": "tuning mode shows at once",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 60,
+       "tuning": 1
+      },
+      "kinds": [
+       "tuningMode"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "hunting idle over eight seconds",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 950,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": []
+     },
+     {
+      "t": 1,
+      "reading": {
+       "rpm": 750,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": []
+     },
+     {
+      "t": 2,
+      "reading": {
+       "rpm": 950,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": []
+     },
+     {
+      "t": 3,
+      "reading": {
+       "rpm": 750,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": []
+     },
+     {
+      "t": 4,
+      "reading": {
+       "rpm": 950,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": []
+     },
+     {
+      "t": 5,
+      "reading": {
+       "rpm": 750,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": []
+     },
+     {
+      "t": 6,
+      "reading": {
+       "rpm": 950,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": []
+     },
+     {
+      "t": 7,
+      "reading": {
+       "rpm": 750,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": []
+     },
+     {
+      "t": 8,
+      "reading": {
+       "rpm": 950,
+       "advance": 10,
+       "map_kpa": 36
+      },
+      "kinds": [
+       "idleUnsteady"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "stumble as the throttle opens",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 40
+      },
+      "kinds": []
+     },
+     {
+      "t": 0.25,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 40
+      },
+      "kinds": []
+     },
+     {
+      "t": 0.5,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 40
+      },
+      "kinds": []
+     },
+     {
+      "t": 0.75,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 85
+      },
+      "kinds": []
+     },
+     {
+      "t": 1.0,
+      "reading": {
+       "rpm": 1850,
+       "map_kpa": 88
+      },
+      "kinds": [
+       "hesitation"
+      ]
+     },
+     {
+      "t": 16.5,
+      "reading": {
+       "rpm": 2000,
+       "map_kpa": 88
+      },
+      "kinds": []
+     }
+    ]
+   },
+   {
+    "name": "upshift is not a stumble",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 4000,
+       "map_kpa": 30
+      },
+      "kinds": []
+     },
+     {
+      "t": 0.25,
+      "reading": {
+       "rpm": 3400,
+       "map_kpa": 30
+      },
+      "kinds": []
+     },
+     {
+      "t": 0.5,
+      "reading": {
+       "rpm": 2900,
+       "map_kpa": 30
+      },
+      "kinds": []
+     },
+     {
+      "t": 0.75,
+      "reading": {
+       "rpm": 2800,
+       "map_kpa": 80
+      },
+      "kinds": []
+     },
+     {
+      "t": 1.0,
+      "reading": {
+       "rpm": 2650,
+       "map_kpa": 85
+      },
+      "kinds": []
+     }
+    ]
+   },
+   {
+    "name": "barometric pressure sets idle vacuum",
+    "engine": null,
+    "curve": null,
+    "calibration": {
+     "baro_kpa": 95
+    },
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 50
+      },
+      "kinds": []
+     },
+     {
+      "t": 8,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 50
+      },
+      "kinds": [
+       "idleVacuumLow"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ported vacuum: no idle vacuum flags",
+    "engine": null,
+    "curve": null,
+    "calibration": {
+     "ported_vacuum": true
+    },
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 99
+      },
+      "kinds": []
+     },
+     {
+      "t": 1,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 88
+      },
+      "kinds": []
+     },
+     {
+      "t": 2,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 99
+      },
+      "kinds": []
+     },
+     {
+      "t": 3,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 88
+      },
+      "kinds": []
+     },
+     {
+      "t": 4,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 99
+      },
+      "kinds": []
+     },
+     {
+      "t": 5,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 88
+      },
+      "kinds": []
+     },
+     {
+      "t": 6,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 99
+      },
+      "kinds": []
+     },
+     {
+      "t": 7,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 88
+      },
+      "kinds": []
+     },
+     {
+      "t": 8,
+      "reading": {
+       "rpm": 900,
+       "advance": 10,
+       "map_kpa": 99
+      },
+      "kinds": []
+     }
+    ]
+   },
+   {
+    "name": "tuning 16 is normal running",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "tuning": 16
+      },
+      "kinds": []
+     }
+    ]
+   },
+   {
+    "name": "other tuning values flag",
+    "engine": null,
+    "curve": null,
+    "steps": [
+     {
+      "t": 0,
+      "reading": {
+       "tuning": 32
+      },
+      "kinds": [
+       "tuningMode"
+      ]
+     }
+    ]
+   }
+  ],
+  "assessments": [
+   {
+    "name": "each speed outside the range",
+    "engine": "MG MGB 18V 846/847",
+    "curve": "default",
+    "readings": [
+     [
+      3000,
+      28,
+      100,
+      10
+     ],
+     [
+      4000,
+      30.6,
+      100,
+      10
+     ]
+    ],
+    "expect": {
+     "change": [
+      [
+       3000,
+       -14.5
+      ]
+     ],
+     "advice_first": "Lower the advance at 3000 rpm by about 15°: it reads 28.0°, and the range there is 7–20°.",
+     "advice_prefixes": [
+      "Lower the advance at 4000 rpm"
+     ],
+     "notes": [
+      "Too few readings to judge at 3500, 4500–6500 rpm."
+     ],
+     "used": 20,
+     "total": 20
+    }
+   },
+   {
+    "name": "steady offset is one shift",
+    "custom": {
+     "name": "mine.csv",
+     "points": [
+      [
+       1000,
+       10
+      ],
+      [
+       4000,
+       30
+      ]
+     ]
+    },
+    "curve": null,
+    "readings": [
+     [
+      1500,
+      8.33,
+      100,
+      10
+     ],
+     [
+      2500,
+      15,
+      100,
+      10
+     ],
+     [
+      3500,
+      21.67,
+      100,
+      10
+     ]
+    ],
+    "expect": {
+     "advice_first": "Raise the whole RPM curve by about 5°. It sits that far below the range at every speed checked (1500–3500 rpm).",
+     "basis": "Your reference curve, ±3°"
+    }
+   },
+   {
+    "name": "within the range",
+    "engine": "MG MGB 18V 846/847",
+    "curve": null,
+    "readings": [
+     [
+      3000,
+      13,
+      100,
+      10
+     ],
+     [
+      3000,
+      30,
+      60,
+      10
+     ]
+    ],
+    "expect": {
+     "advice_first": "The advance sits within the range at every speed with enough readings. No change to the curve is suggested.",
+     "advice_count": 1,
+     "note_prefixes": [
+      "10 readings with the throttle part open weren't judged"
+     ]
+    }
+   },
+   {
+    "name": "no readings",
+    "engine": "MG MGB 18V 846/847",
+    "curve": null,
+    "readings": [],
+    "expect": {
+     "advice_prefixes": [
+      "Not enough readings"
+     ]
+    }
+   }
+  ]
+ },
+ "drive": {
+  "_doc": "A scripted drive (records are [seconds, hex payload]) and what tune123/drive.py and DriveSummary.swift make of it with the calibration given.",
+  "calibration": {
+   "strobe_offset_deg": 0.0,
+   "volts_offset": 0.4,
+   "baro_kpa": 100.0
+  },
+  "records": [
+   [
+    0.0,
+    "30303545203236334b204132456820"
+   ],
+   [
+    0.25,
+    "30303545203236334b204132456820"
+   ],
+   [
+    0.5,
+    "30303545203236334b204132456820"
+   ],
+   [
+    0.75,
+    "30303545203236334b204132456820"
+   ],
+   [
+    1.0,
+    "303046562032323448204133436720"
+   ],
+   [
+    1.25,
+    "303046562032323448204133436720"
+   ],
+   [
+    1.5,
+    "303046562032323448204133436720"
+   ],
+   [
+    1.75,
+    "303046562032323448204133436720"
+   ],
+   [
+    2.0,
+    "303133442032323145204133436720"
+   ],
+   [
+    2.25,
+    "303133442032323145204133436720"
+   ],
+   [
+    2.5,
+    "303133442032323145204133436720"
+   ],
+   [
+    2.75,
+    "303133442032323145204133436720"
+   ],
+   [
+    3.0,
+    "303046562032323448204133436720"
+   ],
+   [
+    3.25,
+    "303046562032323448204133436720"
+   ],
+   [
+    3.5,
+    "303046562032323448204133436720"
+   ],
+   [
+    3.75,
+    "303046562032323448204133436720"
+   ],
+   [
+    4.0,
+    "303133442032323145204133436720"
+   ],
+   [
+    4.25,
+    "303133442032323145204133436720"
+   ],
+   [
+    4.5,
+    "303133442032323145204133436720"
+   ],
+   [
+    4.75,
+    "303133442032323145204133436720"
+   ],
+   [
+    5.0,
+    "303046562032323448204133436720"
+   ],
+   [
+    5.25,
+    "303046562032323448204133436720"
+   ],
+   [
+    5.5,
+    "303046562032323448204133436720"
+   ],
+   [
+    5.75,
+    "303046562032323448204133436720"
+   ],
+   [
+    6.0,
+    "303133442032323145204133436720"
+   ],
+   [
+    6.25,
+    "303133442032323145204133436720"
+   ],
+   [
+    6.5,
+    "303133442032323145204133436720"
+   ],
+   [
+    6.75,
+    "303133442032323145204133436720"
+   ],
+   [
+    7.0,
+    "303046562032323448204133436720"
+   ],
+   [
+    7.25,
+    "303046562032323448204133436720"
+   ],
+   [
+    7.5,
+    "303046562032323448204133436720"
+   ],
+   [
+    7.75,
+    "303046562032323448204133436720"
+   ],
+   [
+    8.0,
+    "303133442032323145204133436720"
+   ],
+   [
+    8.25,
+    "303133442032323145204133436720"
+   ],
+   [
+    8.5,
+    "303133442032323145204133436720"
+   ],
+   [
+    8.75,
+    "303133442032323145204133436720"
+   ],
+   [
+    9.0,
+    "303046562032323448204133436720"
+   ],
+   [
+    9.25,
+    "303046562032323448204133436720"
+   ],
+   [
+    9.5,
+    "303046562032323448204133436720"
+   ],
+   [
+    9.75,
+    "303046562032323448204133436720"
+   ],
+   [
+    10.0,
+    "303133442032323145204133436720"
+   ],
+   [
+    10.25,
+    "303133442032323145204133436720"
+   ],
+   [
+    10.5,
+    "303133442032323145204133436720"
+   ],
+   [
+    10.75,
+    "303133442032323145204133436720"
+   ],
+   [
+    11.0,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    11.25,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    11.5,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    11.75,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    12.0,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    12.25,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    12.5,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    12.75,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    13.0,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    13.25,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    13.5,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    13.75,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    14.0,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    14.25,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    14.5,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    14.75,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    15.0,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    15.25,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    15.5,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    15.75,
+    "3032384a203232384c204133385c20"
+   ],
+   [
+    16.0,
+    "3032384a203235354c204133385c20"
+   ],
+   [
+    16.25,
+    "30323547203235384f204133385c20"
+   ],
+   [
+    16.5,
+    "3032394b2032334358204133385c20"
+   ],
+   [
+    16.75,
+    "3032394b2032334358204133385c20"
+   ],
+   [
+    17.0,
+    "3032394b2032334358204133385c20"
+   ],
+   [
+    17.25,
+    "3032394b2032334358204133385c20"
+   ],
+   [
+    17.5,
+    "3032394b2032334358204133385c20"
+   ],
+   [
+    17.75,
+    "3032394b2032334358204133385c20"
+   ],
+   [
+    18.0,
+    "3032394b2032334358204133385c20"
+   ],
+   [
+    18.25,
+    "3032394b2032334358204133385c20"
+   ],
+   [
+    18.5,
+    "3032394b2032334358204133385c203430314520"
+   ],
+   [
+    18.75,
+    "3032394b2032334358204133385c203430314520"
+   ],
+   [
+    19.0,
+    "3032394b2032334358204133385c203430314520"
+   ],
+   [
+    19.25,
+    "3032394b2032334358204133385c203430314520"
+   ]
+  ],
+  "expect": {
+   "seconds": 19.25,
+   "load_map": {
+    "rpm_step": 500.0,
+    "kpa_step": 10.0,
+    "cells": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "cranking_min_v": 10.534375,
+   "charging": {
+    "median_v": 12.7375,
+    "low_fraction": 1.0
+   },
+   "idle": {
+    "rpm": [
+     750.0,
+     950.0
+    ],
+    "inhg": [
+     18.89918172449127,
+     19.7850808678268
+    ]
+   },
+   "hesitations": [
+    [
+     16.25,
+     2000.0,
+     150.0
+    ]
+   ],
+   "tuning_seen": true
+  }
+ },
+ "calibration": {
+  "_doc": "Calibration.offset and BaroCapture (tune123/calibration.py, Calibration.swift). Baro steps give seconds, rpm and kPa; capture is the value returned at that step.",
+  "offsets": [
+   {
+    "measured": 12,
+    "reported": 10.4,
+    "offset": 1.6
+   },
+   {
+    "measured": 13.8,
+    "reported": 14.1,
+    "offset": -0.3
+   }
+  ],
+  "baro": [
+   {
+    "name": "steady with the engine stopped",
+    "steps": [
+     [
+      0,
+      0,
+      99
+     ],
+     [
+      1,
+      0,
+      99
+     ],
+     [
+      2,
+      0,
+      100
+     ]
+    ],
+    "captures": [
+     null,
+     null,
+     99
+    ]
+   },
+   {
+    "name": "engine running never captures",
+    "steps": [
+     [
+      0,
+      800,
+      40
+     ],
+     [
+      1,
+      800,
+      40
+     ],
+     [
+      3,
+      800,
+      40
+     ]
+    ],
+    "captures": [
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "a jump restarts the wait",
+    "steps": [
+     [
+      0,
+      0,
+      99
+     ],
+     [
+      1,
+      0,
+      95
+     ],
+     [
+      2,
+      0,
+      95
+     ],
+     [
+      3,
+      0,
+      95
+     ]
+    ],
+    "captures": [
+     null,
+     null,
+     null,
+     95
+    ]
+   },
+   {
+    "name": "out of range is ignored",
+    "steps": [
+     [
+      0,
+      null,
+      60
+     ],
+     [
+      3,
+      null,
+      60
+     ]
+    ],
+    "captures": [
+     null,
+     null
+    ]
+   }
+  ]
+ },
+ "palette": {
+  "_doc": "tune123/palette.py and GaugePalette.swift: whether each dial/number pair from the manifest palette is offered.",
+  "pairs": [
+   {
+    "dial": "black",
+    "ink": "cream",
+    "allowed": true
+   },
+   {
+    "dial": "black",
+    "ink": "white",
+    "allowed": true
+   },
+   {
+    "dial": "black",
+    "ink": "black",
+    "allowed": false
+   },
+   {
+    "dial": "black",
+    "ink": "amber",
+    "allowed": true
+   },
+   {
+    "dial": "black",
+    "ink": "red",
+    "allowed": true
+   },
+   {
+    "dial": "black",
+    "ink": "green",
+    "allowed": true
+   },
+   {
+    "dial": "ivory",
+    "ink": "cream",
+    "allowed": false
+   },
+   {
+    "dial": "ivory",
+    "ink": "white",
+    "allowed": false
+   },
+   {
+    "dial": "ivory",
+    "ink": "black",
+    "allowed": true
+   },
+   {
+    "dial": "ivory",
+    "ink": "amber",
+    "allowed": false
+   },
+   {
+    "dial": "ivory",
+    "ink": "red",
+    "allowed": false
+   },
+   {
+    "dial": "ivory",
+    "ink": "green",
+    "allowed": false
+   },
+   {
+    "dial": "silver",
+    "ink": "cream",
+    "allowed": false
+   },
+   {
+    "dial": "silver",
+    "ink": "white",
+    "allowed": false
+   },
+   {
+    "dial": "silver",
+    "ink": "black",
+    "allowed": true
+   },
+   {
+    "dial": "silver",
+    "ink": "amber",
+    "allowed": false
+   },
+   {
+    "dial": "silver",
+    "ink": "red",
+    "allowed": false
+   },
+   {
+    "dial": "silver",
+    "ink": "green",
+    "allowed": false
+   },
+   {
+    "dial": "green",
+    "ink": "cream",
+    "allowed": true
+   },
+   {
+    "dial": "green",
+    "ink": "white",
+    "allowed": true
+   },
+   {
+    "dial": "green",
+    "ink": "black",
+    "allowed": false
+   },
+   {
+    "dial": "green",
+    "ink": "amber",
+    "allowed": true
+   },
+   {
+    "dial": "green",
+    "ink": "red",
+    "allowed": false
+   },
+   {
+    "dial": "green",
+    "ink": "green",
+    "allowed": true
+   },
+   {
+    "dial": "burgundy",
+    "ink": "cream",
+    "allowed": true
+   },
+   {
+    "dial": "burgundy",
+    "ink": "white",
+    "allowed": true
+   },
+   {
+    "dial": "burgundy",
+    "ink": "black",
+    "allowed": false
+   },
+   {
+    "dial": "burgundy",
+    "ink": "amber",
+    "allowed": true
+   },
+   {
+    "dial": "burgundy",
+    "ink": "red",
+    "allowed": true
+   },
+   {
+    "dial": "burgundy",
+    "ink": "green",
+    "allowed": true
+   },
+   {
+    "dial": "navy",
+    "ink": "cream",
+    "allowed": true
+   },
+   {
+    "dial": "navy",
+    "ink": "white",
+    "allowed": true
+   },
+   {
+    "dial": "navy",
+    "ink": "black",
+    "allowed": false
+   },
+   {
+    "dial": "navy",
+    "ink": "amber",
+    "allowed": true
+   },
+   {
+    "dial": "navy",
+    "ink": "red",
+    "allowed": true
+   },
+   {
+    "dial": "navy",
+    "ink": "green",
+    "allowed": true
+   }
+  ]
+ },
+ "nus": {
+  "_doc": "Newer units' NUS start-up (tune123/sources/ble.py NUS_*, BRSPRequests.nus* in Link.swift): no mode write; these writes with a pause between, then the brsp keepalive at this interval.",
+  "handshake": [
+   "24",
+   "0d"
+  ],
+  "pause_s": 0.12,
+  "keepalive_s": 1.65
+ },
+ "check_lamp": {
+  "_doc": "The CHECK lamp (dash/pages.py Warnings, CheckLamp.swift). Each step feeds the checker's flags at t seconds, or acknowledges (the Checks screen showed), or clears, or clears earlier (drops cleared problems, keeps present ones); then the lamp and the list are as given: [kind, present now, times it appeared], present problems in check order, then cleared ones latest first.",
+  "steps": [
+   {
+    "t": 0,
+    "flags": [],
+    "lit": false,
+    "items": []
+   },
+   {
+    "t": 1,
+    "flags": [
+     "chargingLow"
+    ],
+    "lit": true,
+    "items": [
+     [
+      "chargingLow",
+      true,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "ack": true,
+    "lit": true,
+    "items": [
+     [
+      "chargingLow",
+      true,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "flags": [],
+    "lit": false,
+    "items": [
+     [
+      "chargingLow",
+      false,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "flags": [
+     "hesitation"
+    ],
+    "lit": true,
+    "items": [
+     [
+      "hesitation",
+      true,
+      1
+     ],
+     [
+      "chargingLow",
+      false,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "flags": [],
+    "lit": true,
+    "items": [
+     [
+      "hesitation",
+      false,
+      1
+     ],
+     [
+      "chargingLow",
+      false,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 6,
+    "flags": [
+     "hesitation",
+     "unitHot"
+    ],
+    "lit": true,
+    "items": [
+     [
+      "unitHot",
+      true,
+      1
+     ],
+     [
+      "hesitation",
+      true,
+      2
+     ],
+     [
+      "chargingLow",
+      false,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 7,
+    "flags": [
+     "unitHot"
+    ],
+    "lit": true,
+    "items": [
+     [
+      "unitHot",
+      true,
+      1
+     ],
+     [
+      "hesitation",
+      false,
+      2
+     ],
+     [
+      "chargingLow",
+      false,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 7.5,
+    "clear_earlier": true,
+    "lit": true,
+    "items": [
+     [
+      "unitHot",
+      true,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 8,
+    "ack": true,
+    "lit": true,
+    "items": [
+     [
+      "unitHot",
+      true,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 9,
+    "flags": [],
+    "lit": false,
+    "items": [
+     [
+      "unitHot",
+      false,
+      1
+     ]
+    ]
+   },
+   {
+    "t": 10,
+    "clear": true,
+    "lit": false,
+    "items": []
+   }
+  ]
+ },
+ "curve_library": {
+  "_doc": "The curve picker's list of testdata/curve_library (dash/pages.py CurvesModel._scan_files, CurveLibrary.swift): [group, title, detail, notes, file relative to the folder]. Files straight in the folder are My curves and keep their file names; a maker folder's files take their Description's Model as the title.",
+  "rows": [
+   [
+    "My curves",
+    "Default curve",
+    "Plausible MGB curve, for the simulator",
+    "",
+    "default"
+   ],
+   [
+    "My curves",
+    "My tune",
+    "Vacuum from 1,500 rpm · limit 6,000 rpm",
+    "",
+    "My tune.123"
+   ],
+   [
+    "MG",
+    "broken",
+    "Can't be read",
+    "",
+    "MG/broken.123"
+   ],
+   [
+    "MG",
+    "MG MGB alpha",
+    "Vacuum from 1,500 rpm · limit 6,000 rpm",
+    "",
+    "MG/a.123"
+   ],
+   [
+    "MG",
+    "MG MGB Beta · Lucas 00001",
+    "Vacuum from 1,500 rpm · limit 6,000 rpm",
+    "Invented for tests: a note.",
+    "MG/b.123"
+   ],
+   [
+    "Triumph",
+    "t",
+    "Vacuum from 1,500 rpm · limit 6,000 rpm",
+    "",
+    "Triumph/t.123"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+#!/bin/sh
+# Puts the display drivers and the Endogen logo in the initramfs, so the panel lights and shows
+# the logo within a couple of seconds instead of ~18 s, when the drivers load from the card.
+PREREQ=""
+prereqs() { echo "$PREREQ"; }
+case "$1" in prereqs) prereqs; exit 0 ;; esac
+. /usr/share/initramfs-tools/hook-functions
+
+# Touch Display 2: panel, its power regulator on I2C, the backlight, and the KMS driver
+manual_add_modules i2c_bcm2835 i2c_mux_pinctrl rpi_panel_v2_regulator pwm_bl panel_ilitek_ili9881c vc4
+mkdir -p "$DESTDIR/splash"
+cp @REPO@/deploy/splash/endogen.rgb565.gz "$DESTDIR/splash/"
