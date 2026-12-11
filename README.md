@@ -7,6 +7,8 @@ The 123\TUNE+ is a superb piece of engineering: it gives a classic engine precis
 ![The dash by day](docs/manual/pi/screenshots/dash-live.png)
 ![The dash at night](docs/manual/pi/screenshots/dash-night.png)
 
+> **Just want a quick look?** You don't need to build anything. [123 On the Go](https://endogenllc.com/123onthego/) puts the same gauges on your iPhone, ready to go: open it beside the car to take a peek at the live data, run a quick test, or check that the engine is running as it should. It also graphs your advance curves and suggests what to change. It's in TestFlight beta; to join, email [endogen.va@gmail.com](mailto:endogen.va@gmail.com?subject=123%20On%20the%20Go%20TestFlight).
+
 **Gauges:**
 - RPM
 - Ignition advance
