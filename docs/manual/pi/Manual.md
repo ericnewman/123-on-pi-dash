@@ -213,6 +213,43 @@ A problem that's present now is marked **NOW**. One that has cleared stays on th
 
 The checks are a guide. Confirm the timing with a timing light before you change anything.
 
+### Read the Curves screen
+
+Open the menu and tap **Curves**. The Curves screen shows your ignition curve on two oscilloscope-style scopes, with the engine's live reading on them. It answers a question no gauge can: is the distributor giving the advance your curve asks for, and does that curve suit your engine?
+
+From the top down, the screen has:
+
+- **The curve's name,** with a note saying where it came from. To change it, tap **CURVE…** (see [Choose and build a curve](#choose-and-build-a-curve)).
+- **COMPARE WITH:** the engine whose published advance the screen shows. To choose it, open **Settings** and tap **Compare with**. **Any** followed by a model name covers every engine listed for that car, with the widest range.
+- **Readouts:** **RPM**, **MEASURED °** (the advance the unit reports), **ON CURVE °** (the advance your curve gives at this speed and pressure), **DIFFERENCE °**, and **PRESSURE kPa** (manifold pressure).
+- **The flag strip,** which shows the first thing worth checking, with the basis of its limit at the right. When there's more than one, it shows **+N more ›**; tap the strip to see them all. With nothing to flag, it reads "Nothing to flag. That doesn't confirm the timing: only a timing light can."
+- **ADVANCE vs RPM:** the curve's RPM part in yellow, and the RPM part plus the vacuum part at the current pressure in cyan. The live reading is a cursor that should sit on the cyan trace, and recent readings trail behind it. The published range for the engine in **Compare with** is a cream band, and anything outside it shows in red.
+- **VACUUM ADVANCE:** the vacuum part of the curve against manifold pressure, with the live reading on it. The legend says from what speed vacuum advance applies.
+
+The dash runs these checks four times a second whatever screen is showing, so the CHECK lamp lights for them on the gauges too.
+
+### Assess the timing
+
+The assessment turns a few minutes of driving into advice on your curve.
+
+1. In **Settings**, choose your engine under **Compare with**.
+2. Drive for a few minutes through the speeds you use, holding each for a few seconds.
+3. Open the **Curves** screen and tap **ASSESS**.
+
+The dash compares up to the last five minutes of readings with the published range, in steps of 500 rpm. A speed needs at least 8 readings, about 2 seconds, to be judged. The report's subtitle shows how many minutes and readings it used, and the basis of the range. It then gives:
+
+- **What to change,** speed by speed, for example "Lower the advance at 3000 rpm by about 14°: it reads 26.6°, and the range there is 6–19°." When every speed checked is off by about the same amount, it suggests one shift of the whole RPM curve instead. When everything is in range, it says no change is suggested.
+- **Notes** on what it couldn't judge, such as speeds with too few readings, or readings with the throttle part open when no curve file is loaded.
+
+The report changes nothing on the unit. Make the change in the 123\TUNE+ app, send the curve to the unit, then check the result with a timing light. If the light disagrees with what the dash shows, set the distributor body position instead of changing the curve.
+
+Keep these limits in mind:
+
+- The distributor reports the advance it commands. A timing light confirms the advance at the crankshaft.
+- Only the RPM part is judged, because the published figures have no vacuum figures.
+- Without your curve loaded, only readings with almost no vacuum count, and normal driving has few of them. Pick your `.123` file with **CURVE…** so part-throttle readings count too.
+- Readings from the demo don't count.
+
 ### Night mode
 
 When you turn on the panel lights, the dash fades over about a second to a backlit look: a warm glow behind each face, dimmer LCDs, and darker chrome, so it doesn't dazzle you at night. When you turn the panel lights off, it fades back to day mode.
@@ -238,20 +275,15 @@ The hold-up supply hasn't been chosen or tested yet. Without one, turning the ke
 
 ## Record and replay drives
 
-The dash can record the raw data it receives from the distributor to a file, and play that file back later on the Pi or on any computer that runs 123 On Pi.
+The dash records the raw data it receives from the distributor, so you can study a drive afterward on the Drive Logs screen, or play it back on the Pi or any computer that runs 123 On Pi.
 
 ### Record a drive
 
-The installed service doesn't record. To record, add the `--log` option to the service:
+The dash records every drive on its own. While it's connected to the distributor, it writes the data to a new file in `~/123 Logs` on the Pi, named for the date and time, for example `drive-2026-12-11T14-05-00.log`. Each run of the dash is one drive, because the Pi shuts down at key-off. The demo isn't recorded.
 
-1. If the read-only card is on, turn it off and reboot (see [Protect the card from power cuts](#protect-the-card-from-power-cuts)).
-2. Run `sudo systemctl edit --full 123dash`.
-3. At the end of the `ExecStart=` line, add `--log` and a file path in your home folder, for example `--log /home/pi/drive.log`, with your user name in place of `pi`.
-4. Save the file, then run `sudo systemctl restart 123dash`.
+To stop recording, open **Settings** and tap **OFF** under **Record drives**.
 
-The dash adds to the same file every time it starts. To keep drives apart, change the file name between drives, or copy the file off the Pi and delete it.
-
-Running `deploy/install.sh` again replaces the service and removes your `--log` option.
+While the read-only card is on, recorded drives disappear at the next restart. To keep drives, turn it off (see [Protect the card from power cuts](#protect-the-card-from-power-cuts)), or copy the logs off the Pi before you switch off.
 
 ### Replay a drive
 
@@ -259,6 +291,25 @@ Running `deploy/install.sh` again replaces the service and removes your `--log` 
 2. In the `123 On Pi` folder on any computer with the dash installed, run `python -m dash.app --source replay --file drive.log`.
 
 The status panel shows **REPLAY** and the file name, and the replay starts again from the beginning when it ends. To play it once, add `--once`; the panel then shows **STOPPED** at the end. To play faster or slower, add `--speed` with a multiplier, for example `--speed 2` for double speed.
+
+### Read a drive in Drive Logs
+
+Open the menu and tap **Drive Logs**. The list on the left shows your recorded drives, newest first, with each file's size. Tap a drive to open it. Above the charts, the dash shows the number of frames and how long the drive was.
+
+Choose a view with the buttons at the top right:
+
+- **CHARTS:** RPM, advance, vacuum and battery voltage across the whole drive, each with its range of readings.
+- **LOAD MAP:** where the engine spent its time, by speed (rpm, across) and manifold pressure (kPa, up). Each cell shows its share of the drive, and brighter cells had more time. Higher pressure means more load. Tune the curve where the time is.
+- **CHECKS:** what the drive says about the car, in the order you'd check it:
+  - **Cranking:** the lowest voltage while the engine cranked. Below about 9.6 V points to a weak battery or poor connections.
+  - **Charging:** the middle battery reading above 1,500 rpm, and the share under 13.0 V.
+  - **Idle:** the speed and vacuum range for most of the idle time, and whether it was steady.
+  - **Hesitation:** each stumble as the throttle opened, and at what speed.
+  - **Tuning mode:** whether the unit reported it during the drive.
+
+The **PAST DRIVES** button on the **Checks** screen opens this view too.
+
+Logs open in 123 On the Go and 123 On Mac too. Copy them from `~/123 Logs` on the Pi.
 
 ## Move between screens
 

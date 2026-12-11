@@ -46,7 +46,7 @@ The CHECK lamp lights when one appears. The Checks screen gives a diagnosis, a r
 **Timing assessment.** Drive for a few minutes through the speeds you use, then tap **ASSESS**. The report tells you, speed by speed, where your engine needs more or less advance, from what it actually did on the road.
 
 **Drive Logs.** Every recorded drive can be opened on the Pi:
-- **Charts** of RPM, advance, manifold pressure, battery, coil current and unit temperature over the whole drive.
+- **Charts** of RPM, advance, vacuum and battery voltage over the whole drive.
 - **A load map** showing where the engine spent its time, by speed and manifold pressure.
 - **The checks** for that drive.
 - **A summary:** cranking voltage, charging voltage, idle steadiness and hesitations.
