@@ -27,6 +27,34 @@ The 123\TUNE+ is a superb piece of engineering: it gives a classic engine precis
 
 **Read-only by design:** the dash never changes timing, curves or the PIN. Every write to the unit passes an allowlist of read requests, and anything else is refused.
 
+## See how your engine is really running
+
+This is the heart of 123 On Pi. The 123\TUNE+ knows things about your engine that are otherwise almost impossible to see: the advance it's giving at this moment, the manifold vacuum, the voltage at the unit and the coil current, all at once, at every speed and load, while you drive. Collecting that the old way would take a timing light, a vacuum gauge and a meter, and none of them can be read at 50 mph. 123 On Pi reads it all continuously, records it, and turns it into answers about your car.
+
+**Live checks.** While you drive, the dash watches for:
+- Timing that's off your loaded curve, or outside the published range for your engine
+- Low charging, or a supply over 15 V
+- A hot unit
+- A slow, unsteady or low-vacuum idle, which can point to a vacuum leak
+- A stumble as the throttle opens
+- Tuning mode left on
+
+The CHECK lamp lights when one appears. The Checks screen gives a diagnosis, a remedy, and the basis for each limit, such as a published figure or owner consensus.
+
+**Curves screen.** Your ignition curve is drawn on two oscilloscope-style scopes, advance against RPM and vacuum advance against manifold pressure, with the live reading moving along them and recent readings trailing behind. Pick your car from 40 classic engines, and the published advance range is drawn as a band; any part of your curve or your readings outside it shows in red.
+
+**Timing assessment.** Drive for a few minutes through the speeds you use, then tap **ASSESS**. The report tells you, speed by speed, where your engine needs more or less advance, from what it actually did on the road.
+
+**Drive Logs.** Every recorded drive can be opened on the Pi:
+- **Charts** of RPM, advance, manifold pressure, battery, coil current and unit temperature over the whole drive.
+- **A load map** showing where the engine spent its time, by speed and manifold pressure.
+- **The checks** for that drive.
+- **A summary:** cranking voltage, charging voltage, idle steadiness and hesitations.
+
+The same logs open in [123 On the Go](https://endogenllc.com/123onthego/) on iPhone, iPad and Mac.
+
+The distributor reports the advance it commands. Before you change anything, confirm the timing with a timing light.
+
 ## Status
 
 | Area | State |
